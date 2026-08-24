@@ -41,8 +41,7 @@ export default function Projects() {
                         text-muted-foreground
                     "
                 >
-                    A selection of projects focused on performance,
-                    accessibility and clean architecture.
+                    Una selección de proyectos enfocados en el rendimiento, la accesibilidad y la arquitectura limpia.
                 </p>
             </header>
 
