@@ -15,8 +15,8 @@ export default function HeroActions() {
         rel="noreferrer"
         className="rounded-xl border border-neutral-300 px-6 py-3 transition hover:bg-neutral-100"
       >
-        Contactarme
-      </a>
+        Enviame un Whatsapp
+      </a> 
 
     </div>
   );

@@ -21,7 +21,7 @@ export default function Navbar() {
             {/* Desktop navigation */}
             <nav
               aria-label="Main navigation"
-              className="hidden gap-6 text-sm text-gray-600 sm:flex"
+              className="hidden gap-6 text-sm text-gray-600 sm:flex items-center"
             >
               <a
                 href="#about"
@@ -46,9 +46,9 @@ export default function Navbar() {
 
               <a
                 href="mailto:ralonzo1337@gmail.com"
-                className="transition-colors duration-200 hover:text-black"
+                className="py-3 transition-colors duration-500 hover:text-white hover:bg-black rounded-xl border border-neutral-300 px-6"
               >
-                Contacto
+                Enviame un correo
               </a>
             </nav>
 
@@ -104,9 +104,9 @@ export default function Navbar() {
                 <a
                   href="mailto:ralonzo1337@gmail.com"
                   onClick={closeMenu}
-                  className="py-3 transition-colors duration-200 hover:text-black"
+                  className="py-3 transition-colors duration-200 hover:text-black rounded-xl border border-neutral-300 px-6 hover:bg-neutral-100"
                 >
-                  Contacto
+                  Enviame un correo
                 </a>
               </div>
             </nav>
