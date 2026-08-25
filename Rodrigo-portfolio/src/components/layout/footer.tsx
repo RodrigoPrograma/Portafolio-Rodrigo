@@ -17,7 +17,7 @@ export default function Footer() {
                 <div className="grid gap-12 lg:grid-cols-[2fr_1fr_1fr]">
                     {/* Identity / CTA */}
                     <div className="max-w-xl">
-                        <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-cyan-400">
+                        <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-(--accent)">
                             Frontend / Full Stack Developer
                         </p>
 
@@ -45,7 +45,7 @@ export default function Footer() {
                                 py-2.5
                                 text-sm
                                 font-medium
-                                text-cyan-400
+                                text-(--accent)
                                 transition-colors
                                 hover:bg-cyan-400
                                 hover:text-black
