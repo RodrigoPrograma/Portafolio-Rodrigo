@@ -12,6 +12,7 @@ export default function BurgerButton({
       type="button"
       aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
       aria-expanded={isOpen}
+      aria-controls="mobile-navigation"
       onClick={onClick}
       className="
         flex
@@ -26,7 +27,6 @@ export default function BurgerButton({
         focus-visible:outline-2
         focus-visible:outline-offset-2
         focus-visible:outline-cyan-600
-        md:hidden
       "
     >
       <span

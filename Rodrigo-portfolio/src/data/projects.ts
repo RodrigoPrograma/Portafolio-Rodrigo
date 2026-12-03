@@ -4,10 +4,23 @@ import estudio from "../assets/projects/Estudio.png";
 import vientos from "../assets/projects/vientos.png";
 import uñas from "../assets/projects/Nails.png";
 import hamburguesa from "../assets/projects/Hamburguesa.png";
+import innovatorio from "../assets/projects/innovatorio.jpg";
 
 import type { Project } from "@/types/project";
 
 export const projects = [
+    {
+        id: "innovatorio",
+        title: "Innovatorio",
+        alt: "Portada de Innovatorio, el observatorio de datos y tendencias",
+        description: "Plataforma de observación de datos que reúne y normaliza información de fuentes oficiales como INDEC, INE e ILOSTAT para explorar tendencias y comparar indicadores mediante gráficos. Participé en el desarrollo frontend como parte del Equipo 6 de Innova Lab.",
+        image: innovatorio,
+        repositoryUrl: "https://github.com/RodrigoPrograma/observatorio-demo",
+        technologies: ["React", "JavaScript", "Bootstrap", "Recharts"],
+        liveUrl: "https://innovatorio.vercel.app/",
+        featured: true,
+        status: "Completado",
+    },
     {
         id: "1",
         title: "Mi primer portafolio",

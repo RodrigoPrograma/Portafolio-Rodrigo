@@ -18,16 +18,21 @@ export default function ProjectCard({
                 overflow-hidden
                 rounded-xl
                 border
-                bg-card
+                bg-white
                 shadow-sm
             "
         >
-            <figure className="aspect-video overflow-hidden">
-                <img
-                    src={project.image}
-                    alt={project.alt}
-                />
-            </figure>
+            {project.image && (
+                <figure className="aspect-video overflow-hidden">
+                    <img
+                        src={project.image}
+                        alt={project.alt ?? ""}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover object-top"
+                    />
+                </figure>
+            )}
 
             <div
                 className="
@@ -39,26 +44,30 @@ export default function ProjectCard({
                 "
             >
                 <header>
-                    <h3 className="
-                    pb-3
-                    pt-1
-                    "
-                    >
+                    {project.context && (
+                        <p className="mb-2 text-sm font-medium text-gray-600">
+                            {project.context}
+                        </p>
+                    )}
+                    <h3 className="mb-2 text-xl font-semibold">
                         {project.title}
-                        <br />
-                        {project.status}
                     </h3>
+
+                    {project.status && (
+                        <p className="mb-2 text-sm text-gray-600">{project.status}</p>
+                    )}
 
                     <p>
                         {project.description}
                     </p>
                 </header>
 
-                <ProjectTags
-                    technologies={project.technologies}
-                />
+                {project.technologies && (
+                    <ProjectTags technologies={project.technologies} />
+                )}
 
                 <ProjectLinks
+                    title={project.title}
                     repositoryUrl={project.repositoryUrl}
                     liveUrl={project.liveUrl}
                 />

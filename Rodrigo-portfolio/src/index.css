@@ -8,11 +8,6 @@
   font-display: swap;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
 /* =========================
    DESIGN TOKENS (BASE)
 ========================= */
@@ -74,6 +69,13 @@ html {
   font-size: 18px;
   line-height: 1.5;
   scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {

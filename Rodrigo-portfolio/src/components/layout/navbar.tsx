@@ -21,8 +21,8 @@ export default function Navbar() {
 
                         {/* Desktop navigation */}
                         <nav
-                            aria-label="Main navigation"
-                            className="hidden gap-6 text-sm text-gray-600 sm:flex items-center"
+                            aria-label="Navegación principal"
+                            className="hidden items-center gap-6 text-sm text-gray-600 lg:flex"
                         >
                             <a
                                 href="#about"
@@ -71,7 +71,8 @@ export default function Navbar() {
 
                         {/* Mobile navigation */}
                         <nav
-                            aria-label="Mobile navigation"
+                            id="mobile-navigation"
+                            aria-label="Navegación móvil"
                             className={`
                 absolute top-16 left-0 w-full
                 border-b border-gray-200

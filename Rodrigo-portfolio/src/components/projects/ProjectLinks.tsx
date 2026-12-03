@@ -1,64 +1,35 @@
 interface ProjectLinksProps {
+    title: string;
     repositoryUrl?: string;
     liveUrl?: string;
 }
 
 export default function ProjectLinks({
+    title,
     repositoryUrl,
     liveUrl,
 }: ProjectLinksProps) {
-    return (
-        <footer
-            className="
-                mt-auto
-        flex
-        items-center
-        justify-between
-        border-t
-        pt-4
-            "
-        >
-            {repositoryUrl && (
-                <a
-                    href={repositoryUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="
-rounded-md
-border
-px-3
-py-2
-text-sm
-font-medium
-transition-colors
-hover:bg-muted
-hover:text-cyan-500
-"
-                >
-                    GitHub
-                </a>
-            )}
+    const links = [
+        { url: repositoryUrl, label: "GitHub" },
+        { url: liveUrl, label: "Ver demo" },
+    ].filter(({ url }) => url);
 
-            {liveUrl && (
+    if (links.length === 0) return null;
+
+    return (
+        <footer className="mt-auto flex flex-wrap gap-3 border-t pt-4">
+            {links.map(({ url, label }) => (
                 <a
-                    href={liveUrl}
+                    key={label}
+                    href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="
-rounded-md
-border
-px-3
-py-2
-text-sm
-font-medium
-transition-colors
-hover:bg-muted
-hover:text-green-500
-"
+                    aria-label={`${label} de ${title}`}
+                    className="rounded-md border px-3 py-2 text-sm font-medium transition-colors hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2"
                 >
-                    Live Demo
+                    {label}
                 </a>
-            )}
+            ))}
         </footer>
     );
 }

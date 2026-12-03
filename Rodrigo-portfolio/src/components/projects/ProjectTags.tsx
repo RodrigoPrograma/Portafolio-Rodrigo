@@ -1,7 +1,5 @@
-import type { Project } from "@/types/project";
-
 interface ProjectTagsProps {
-    technologies: Project["technologies"];
+    technologies: readonly string[];
 }
 
 export default function ProjectTags({
